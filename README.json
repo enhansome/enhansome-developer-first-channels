@@ -17,11 +17,11 @@
                 "id": 32484381,
                 "language": "HTML",
                 "license": null,
-                "last_commit": "2026-11-29T18:09:42Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-01T08:14:09Z",
+                "open_issues": 12,
                 "owner": "ripienaar",
                 "repo": "free-for-dev",
-                "stars": 144462,
+                "stars": 144559,
                 "topics": [
                   "awesome-list",
                   "free-for-developers"
@@ -45,7 +45,7 @@
                 "open_issues": 5,
                 "owner": "agarrharr",
                 "repo": "awesome-cli-apps",
-                "stars": 20667,
+                "stars": 20670,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -72,7 +72,7 @@
                 "open_issues": 166,
                 "owner": "RunaCapital",
                 "repo": "awesome-oss-alternatives",
-                "stars": 19914,
+                "stars": 19915,
                 "topics": [
                   "alternatives",
                   "awesome",
@@ -101,10 +101,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-20T12:16:34Z",
-                "open_issues": 1446,
+                "open_issues": 1443,
                 "owner": "steven2358",
                 "repo": "awesome-generative-ai",
-                "stars": 12876,
+                "stars": 12877,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -130,7 +130,7 @@
                 "id": 72878982,
                 "language": null,
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T21:25:59Z",
+                "last_commit": "2026-11-30T22:01:21Z",
                 "open_issues": 99,
                 "owner": "cncf",
                 "repo": "landscape",
@@ -161,10 +161,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-08-27T15:25:27Z",
-                "open_issues": 604,
+                "open_issues": 613,
                 "owner": "jamesmurdza",
                 "repo": "awesome-ai-devtools",
-                "stars": 4002,
+                "stars": 4001,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:04.928Z"
@@ -233,7 +233,7 @@
                 "open_issues": 3,
                 "owner": "agamm",
                 "repo": "awesome-developer-first",
-                "stars": 1902,
+                "stars": 1903,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -280,7 +280,7 @@
                 "open_issues": 12,
                 "owner": "opencompany",
                 "repo": "awesome-open-company",
-                "stars": 1328,
+                "stars": 1329,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:04.928Z"
@@ -298,7 +298,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-07-09T17:29:58Z",
-                "open_issues": 323,
+                "open_issues": 324,
                 "owner": "e2b-dev",
                 "repo": "awesome-ai-sdks",
                 "stars": 1245,
@@ -337,7 +337,7 @@
                 "id": 114417462,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T14:36:42Z",
+                "last_commit": "2026-12-01T03:22:14Z",
                 "open_issues": 10,
                 "owner": "apisyouwonthate",
                 "repo": "openapi.tools",
@@ -393,7 +393,7 @@
                 "open_issues": 49,
                 "owner": "elie222",
                 "repo": "learn-from-open-source",
-                "stars": 685,
+                "stars": 687,
                 "topics": [
                   "hacktoberfest",
                   "opensource"
@@ -417,7 +417,7 @@
                 "open_issues": 2,
                 "owner": "daytona",
                 "repo": "ai-enablement-stack",
-                "stars": 647,
+                "stars": 648,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:04.928Z"
@@ -435,7 +435,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-07-27T22:11:36Z",
-                "open_issues": 114,
+                "open_issues": 118,
                 "owner": "moimikey",
                 "repo": "awesome-devtools",
                 "stars": 546,
@@ -539,7 +539,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-10-28T16:58:56Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "flatlogic",
                 "repo": "awesome-ai-software-development-agents",
                 "stars": 208,
@@ -587,7 +587,7 @@
                 "id": 724531474,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-25T14:14:03Z",
+                "last_commit": "2026-12-01T09:31:02Z",
                 "open_issues": 0,
                 "owner": "fmerian",
                 "repo": "awesome-product-hunt",
@@ -617,8 +617,8 @@
                 "id": 688039657,
                 "language": "MDX",
                 "license": null,
-                "last_commit": "2026-11-23T09:46:30Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T11:17:18Z",
+                "open_issues": 0,
                 "owner": "supabase-community",
                 "repo": "launchweek.dev",
                 "stars": 141,
@@ -644,7 +644,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-10-12T09:35:51Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "SimoMay",
                 "repo": "find-oss",
                 "stars": 94,
@@ -754,7 +754,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-10-19T03:19:22Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "auchenberg",
                 "repo": "ai-tools-integrations-market-map",
                 "stars": 22,
@@ -1011,7 +1011,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:10:11.009Z",
+    "last_updated": "2026-12-01T11:44:21.183Z",
     "original_repository_info": {
       "archived": false,
       "description": "hand-picked places to promote your developer-first product",
@@ -1019,7 +1019,7 @@
       "id": 608380863,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-17T11:49:21Z",
+      "last_commit": "2026-11-30T10:57:52Z",
       "open_issues": 1,
       "owner": "fmerian",
       "repo": "awesome-developer-first-channels",
@@ -1041,7 +1041,7 @@
         "startups"
       ]
     },
-    "original_repository_sha": "4f083ded51c7ad4cb29b91570f82224c2992b218",
+    "original_repository_sha": "f5e66b73c32e923432a98c0651779a800401edc0",
     "enhanced_repository": "enhansome/enhansome-developer-first-channels",
     "enhanced_repository_description": null,
     "title": "awesome-developer-first-channels with stars"
