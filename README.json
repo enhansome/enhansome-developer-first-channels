@@ -17,11 +17,11 @@
                 "id": 32484381,
                 "language": "HTML",
                 "license": null,
-                "last_commit": "2026-12-01T08:14:09Z",
+                "last_commit": "2026-12-02T05:55:58Z",
                 "open_issues": 12,
                 "owner": "ripienaar",
                 "repo": "free-for-dev",
-                "stars": 144559,
+                "stars": 144668,
                 "topics": [
                   "awesome-list",
                   "free-for-developers"
@@ -45,7 +45,7 @@
                 "open_issues": 5,
                 "owner": "agarrharr",
                 "repo": "awesome-cli-apps",
-                "stars": 20670,
+                "stars": 20674,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -72,7 +72,7 @@
                 "open_issues": 166,
                 "owner": "RunaCapital",
                 "repo": "awesome-oss-alternatives",
-                "stars": 19915,
+                "stars": 19918,
                 "topics": [
                   "alternatives",
                   "awesome",
@@ -101,10 +101,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-20T12:16:34Z",
-                "open_issues": 1443,
+                "open_issues": 1439,
                 "owner": "steven2358",
                 "repo": "awesome-generative-ai",
-                "stars": 12877,
+                "stars": 12879,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -130,11 +130,11 @@
                 "id": 72878982,
                 "language": null,
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T22:01:21Z",
-                "open_issues": 99,
+                "last_commit": "2026-12-02T15:11:31Z",
+                "open_issues": 102,
                 "owner": "cncf",
                 "repo": "landscape",
-                "stars": 10046,
+                "stars": 10045,
                 "topics": [
                   "cloud-native",
                   "cncf",
@@ -161,7 +161,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-08-27T15:25:27Z",
-                "open_issues": 613,
+                "open_issues": 619,
                 "owner": "jamesmurdza",
                 "repo": "awesome-ai-devtools",
                 "stars": 4001,
@@ -259,7 +259,7 @@
                 "open_issues": 8,
                 "owner": "tvvocold",
                 "repo": "FOSS-for-Dev",
-                "stars": 1469,
+                "stars": 1471,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:04.928Z"
@@ -280,7 +280,7 @@
                 "open_issues": 12,
                 "owner": "opencompany",
                 "repo": "awesome-open-company",
-                "stars": 1329,
+                "stars": 1330,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:04.928Z"
@@ -298,7 +298,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-07-09T17:29:58Z",
-                "open_issues": 324,
+                "open_issues": 325,
                 "owner": "e2b-dev",
                 "repo": "awesome-ai-sdks",
                 "stars": 1245,
@@ -337,7 +337,7 @@
                 "id": 114417462,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T03:22:14Z",
+                "last_commit": "2026-12-02T12:54:57Z",
                 "open_issues": 10,
                 "owner": "apisyouwonthate",
                 "repo": "openapi.tools",
@@ -369,7 +369,7 @@
                 "language": null,
                 "license": "CC-BY-SA-4.0",
                 "last_commit": "2024-07-03T18:08:54Z",
-                "open_issues": 58,
+                "open_issues": 57,
                 "owner": "joubertredrat",
                 "repo": "awesome-devops",
                 "stars": 843,
@@ -393,7 +393,7 @@
                 "open_issues": 49,
                 "owner": "elie222",
                 "repo": "learn-from-open-source",
-                "stars": 687,
+                "stars": 689,
                 "topics": [
                   "hacktoberfest",
                   "opensource"
@@ -417,7 +417,7 @@
                 "open_issues": 2,
                 "owner": "daytona",
                 "repo": "ai-enablement-stack",
-                "stars": 648,
+                "stars": 647,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:04.928Z"
@@ -488,7 +488,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2024-03-13T20:49:28Z",
-                "open_issues": 26,
+                "open_issues": 27,
                 "owner": "maxprilutskiy",
                 "repo": "awesome-side-project",
                 "stars": 362,
@@ -591,7 +591,7 @@
                 "open_issues": 0,
                 "owner": "fmerian",
                 "repo": "awesome-product-hunt",
-                "stars": 152,
+                "stars": 153,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -934,7 +934,7 @@
                 "open_issues": 27,
                 "owner": "mhxion",
                 "repo": "awesome-discord-communities",
-                "stars": 3644,
+                "stars": 3647,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1011,7 +1011,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:44:21.183Z",
+    "last_updated": "2026-12-02T18:10:41.050Z",
     "original_repository_info": {
       "archived": false,
       "description": "hand-picked places to promote your developer-first product",
@@ -1023,7 +1023,7 @@
       "open_issues": 1,
       "owner": "fmerian",
       "repo": "awesome-developer-first-channels",
-      "stars": 180,
+      "stars": 181,
       "topics": [
         "awesome",
         "awesome-list",
